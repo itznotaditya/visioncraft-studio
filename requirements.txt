@@ -1,0 +1,40 @@
+# Core Dependencies
+flask==2.3.3
+flask-cors==4.0.0
+torch==2.0.1
+torchvision==0.15.2
+transformers==4.33.0
+peft==0.5.0
+accelerate==0.23.0
+
+# Image Processing
+Pillow==10.0.0
+opencv-python==4.8.0.76
+
+# Video Processing
+ffmpeg-python==0.2.0
+scenedetect==0.6.2
+
+# Medical Imaging
+faiss-cpu==1.7.4
+pydicom==2.4.3
+
+# NLP & Evaluation
+nltk==3.8.1
+rouge-score==0.1.2
+pycocoevalcap==1.2
+
+# Utilities
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0
+gtts==2.3.2
+pydub==0.25.1
+
+# Dataset
+datasets==2.14.5
+
+# Additional
+tqdm==4.66.1
+requests==2.31.0
+python-dotenv==1.0.0
